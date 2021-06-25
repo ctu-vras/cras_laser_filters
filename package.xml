@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>cras_laser_filters</name>
+  <version>1.0.0</version>
+  <description>The laser filtering tools made by CRAS</description>
+
+  <license>BSD</license>
+
+  <maintainer email="peckama2@fel.cvut.cz">Martin Pecka</maintainer>
+  <author email="martin.pecka@fel.cvut.cz">Martin Pecka</author>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>cras_cpp_common</depend>
+  <depend>dynamic_reconfigure</depend>
+  <depend>filters</depend>
+  <depend>nodelet</depend>
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+
+  <build_depend>pluginlib</build_depend>
+
+  <export>
+    <filters plugin="${prefix}/cras_laser_filters.xml"/>
+    <nodelet plugin="${prefix}/nodelets.xml" />
+  </export>
+</package>

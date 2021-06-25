@@ -1,0 +1,18 @@
+<class_libraries>
+    <library path="lib/libcras_laser_filters">
+        <class name="cras_laser_filters/LostRaysFilter"
+               type="cras_laser_filters::LostRaysFilter"
+               base_class_type="filters::FilterBase<sensor_msgs::LaserScan>">
+            <description>
+                This filter retains only those rays that got lost on their way.
+            </description>
+        </class>
+        <class name="cras_laser_filters/LostRaysCloudFilter"
+               type="cras_laser_filters::LostRaysCloudFilter"
+               base_class_type="filters::FilterBase<sensor_msgs::PointCloud2>">
+            <description>
+                This filter retains only those rays that got lost on their way.
+            </description>
+        </class>
+    </library>
+</class_libraries>
