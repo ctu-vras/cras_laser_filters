@@ -29,15 +29,15 @@ add_library(cras_laser_filters
     src/LostRaysFilter.cpp src/LostRaysCloudFilter.cpp)
 target_link_libraries(cras_laser_filters ${catkin_LIBRARIES})
 
-add_library(scan_to_scan_filter_chain
+add_library(scan_to_scan_filter_chain_cras
   src/nodelets/scan_to_scan_filter_chain.cpp)
-add_dependencies(scan_to_scan_filter_chain ${catkin_EXPORTED_TARGETS})
-target_link_libraries(scan_to_scan_filter_chain ${catkin_LIBRARIES})
+add_dependencies(scan_to_scan_filter_chain_cras ${catkin_EXPORTED_TARGETS})
+target_link_libraries(scan_to_scan_filter_chain_cras ${catkin_LIBRARIES})
 
-add_library(cloud_to_cloud_filter_chain
+add_library(cloud_to_cloud_filter_chain_cras
   src/nodelets/cloud_to_cloud_filter_chain.cpp)
-add_dependencies(cloud_to_cloud_filter_chain ${catkin_EXPORTED_TARGETS})
-target_link_libraries(cloud_to_cloud_filter_chain ${catkin_LIBRARIES})
+add_dependencies(cloud_to_cloud_filter_chain_cras ${catkin_EXPORTED_TARGETS})
+target_link_libraries(cloud_to_cloud_filter_chain_cras ${catkin_LIBRARIES})
 
 #############
 ## Install ##
@@ -48,7 +48,7 @@ install(DIRECTORY include/${PROJECT_NAME}/
   FILES_MATCHING REGEX ".*\\.hp?p?$"
 )
 
-install(TARGETS cras_laser_filters scan_to_scan_filter_chain cloud_to_cloud_filter_chain
+install(TARGETS cras_laser_filters scan_to_scan_filter_chain_cras cloud_to_cloud_filter_chain_cras
   ARCHIVE DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
   LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}

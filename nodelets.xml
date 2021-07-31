@@ -1,11 +1,11 @@
-<library path="lib/libscan_to_scan_filter_chain">
+<library path="lib/libscan_to_scan_filter_chain_cras">
   <class name="cras_laser_filters/scan_to_scan_filter_chain" type="cras_laser_filters::ScanToScanFilterChain" base_class_type="nodelet::Nodelet">
     <description>
       Laser filtering's task is to alter the raw laser scans to increase their usability.
     </description>
   </class>
 </library>
-<library path="lib/libcloud_to_cloud_filter_chain">
+<library path="lib/libcloud_to_cloud_filter_chain_cras">
   <class name="cras_laser_filters/cloud_to_cloud_filter_chain" type="cras_laser_filters::CloudToCloudFilterChain" base_class_type="nodelet::Nodelet">
     <description>
       Laser filtering's task is to alter the raw laser scans to increase their usability.
