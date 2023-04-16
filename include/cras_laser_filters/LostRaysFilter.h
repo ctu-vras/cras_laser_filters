@@ -1,6 +1,6 @@
 #pragma once
 
-#include <cras_cpp_common/filter_utils.hpp>
+#include <cras_cpp_common/filter_utils/filter_base.hpp>
 #include <sensor_msgs/LaserScan.h>
 
 namespace cras_laser_filters {

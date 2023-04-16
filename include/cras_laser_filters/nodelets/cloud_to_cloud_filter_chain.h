@@ -3,10 +3,8 @@
 #include <ros/ros.h>
 #include <sensor_msgs/PointCloud2.h>
 
-#include <cras_cpp_common/filter_utils.hpp>
+#include <cras_cpp_common/filter_utils/filter_chain_nodelet.hpp>
 #include <cras_cpp_common/nodelet_utils.hpp>
-
-#include <cras_cpp_common/filter_chain_nodelet.hpp>
 
 namespace cras_laser_filters {
 /*

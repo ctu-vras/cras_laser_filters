@@ -4,7 +4,7 @@
 #include <vector>
 #include <Eigen/Core>
 
-#include <cras_cpp_common/filter_utils.hpp>
+#include <cras_cpp_common/filter_utils/filter_base.hpp>
 #include <sensor_msgs/PointCloud2.h>
 
 namespace cras_laser_filters {
